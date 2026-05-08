@@ -1,0 +1,207 @@
+<!doctype html>
+
+<html class="dark" lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-bright": "#353940",
+              "tertiary-fixed-dim": "#ffb4a2",
+              "on-primary": "#00363d",
+              "inverse-on-surface": "#2d3137",
+              "surface-container-low": "#181c22",
+              "on-secondary-container": "#6a4800",
+              "on-error-container": "#ffdad6",
+              "on-error": "#690005",
+              "surface-variant": "#31353c",
+              "on-surface-variant": "#bac9cc",
+              "on-secondary-fixed-variant": "#604100",
+              "on-tertiary": "#621100",
+              "inverse-surface": "#dfe2eb",
+              "on-background": "#dfe2eb",
+              surface: "#10141a",
+              "on-surface": "#dfe2eb",
+              "on-primary-fixed": "#001f24",
+              "on-tertiary-fixed-variant": "#8a1d00",
+              "error-container": "#93000a",
+              "on-tertiary-fixed": "#3c0700",
+              error: "#ffb4ab",
+              primary: "#c3f5ff",
+              "surface-container-high": "#262a31",
+              "secondary-fixed-dim": "#ffba38",
+              "surface-dim": "#10141a",
+              "surface-container-highest": "#31353c",
+              "on-secondary": "#432c00",
+              "on-primary-container": "#00626e",
+              "outline-variant": "#3b494c",
+              "on-secondary-fixed": "#281900",
+              secondary: "#ffd799",
+              "tertiary-fixed": "#ffdad2",
+              background: "#10141a",
+              "secondary-container": "#feb300",
+              "inverse-primary": "#006875",
+              "secondary-fixed": "#ffdeac",
+              "on-primary-fixed-variant": "#004f58",
+              "surface-tint": "#00daf3",
+              "primary-fixed-dim": "#00daf3",
+              "tertiary-container": "#ffc2b3",
+              tertiary: "#ffe7e2",
+              outline: "#849396",
+              "surface-container-lowest": "#0a0e14",
+              "primary-fixed": "#9cf0ff",
+              "on-tertiary-container": "#aa2600",
+              "surface-container": "#1c2026",
+              "primary-container": "#00e5ff",
+            },
+            fontFamily: {
+              headline: ["Noto Serif"],
+              body: ["Manrope"],
+              label: ["Manrope"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .glass-panel {
+        background: rgba(49, 53, 60, 0.6);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .rim-light {
+        box-shadow:
+          inset 0 1px 1px rgba(195, 245, 255, 0.15),
+          0 20px 40px rgba(0, 0, 0, 0.4);
+      }
+      .text-glow {
+        text-shadow: 0 0 15px rgba(0, 218, 243, 0.4);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-surface text-on-surface font-body min-h-screen relative overflow-hidden selection:bg-primary/30 selection:text-primary"
+  >
+    <!-- Ambient Background Layer -->
+    <div class="fixed inset-0 z-0">
+      <img
+        alt="UNKLABFIT Background"
+        class="w-full h-full object-cover opacity-40 mix-blend-luminosity"
+        data-alt="Cinematic wide shot of a futuristic dark fitness laboratory with cyan glowing medical displays and sleek metallic surfaces in soft focus"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxbQcMyqxrqWTQ8kNlVJmaYmuJ-eaVNdfhEaQznrS5NQV2WLDZtQBVtyFA1gGWCQeqgozEYfMkwzFNpKoejUILd8hNswQGLSbm8k7aaLQti_Dscv5hIlPjfDyhlSdzBuJlqGBiv9dSGRJtjrzUEfwViFiIrpjlcodZOjY2i1fjSBRZz2bB-_v4EA1N_rQajgUIfFzA3_WopYKaHCSkkEtkh2pC-MlCzDaDo2UkOeKq5OBk3NyqiQVuW7xmkLm39Bs9Nl9jpx3Ejl0"
+      />
+      <div
+        class="absolute inset-0 bg-gradient-to-tr from-surface via-surface/80 to-transparent"
+      ></div>
+      <div
+        class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/5 rounded-full blur-[120px]"
+      ></div>
+      <div
+        class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary/5 rounded-full blur-[120px]"
+      ></div>
+    </div>
+    <!-- Main Content Canvas -->
+    <main
+      class="relative z-10 flex flex-col items-center justify-center min-h-screen px-6"
+    >
+      <!-- Branding Header (Asymmetrical Floating Anchor) -->
+      <header class="absolute top-12 left-12 hidden md:block">
+        <h2
+          class="font-headline italic text-2xl text-primary tracking-tight font-bold"
+        >
+          UNKLABFIT
+          <span
+            class="text-on-surface-variant font-body not-italic text-sm tracking-[0.2em] ml-2 font-light"
+            >AI MONITOR</span
+          >
+        </h2>
+      </header>
+      <!-- Central Welcome Card -->
+      <div
+        class="glass-panel rim-light rounded-xl p-8 md:p-16 max-w-xl w-full flex flex-col items-center text-center space-y-10 border border-white/5"
+      >
+        <!-- AI Pulse Indicator -->
+        <div
+          class="relative flex items-center justify-center w-24 h-24 rounded-full bg-primary/5"
+        >
+          <div
+            class="absolute inset-0 bg-primary/10 rounded-full animate-pulse"
+          ></div>
+          <span
+            class="material-symbols-outlined text-4xl text-primary-fixed-dim"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+          >
+            monitoring
+          </span>
+        </div>
+        <!-- Typography Cluster -->
+        <div class="space-y-4">
+          <h1
+            class="font-headline text-5xl md:text-7xl font-bold text-on-surface tracking-tight leading-tight text-glow"
+          >
+            Selamat Datang
+          </h1>
+          <p
+            class="font-body text-on-surface-variant text-lg max-w-sm mx-auto leading-relaxed tracking-wide"
+          >
+            Deteksi Standar Pakaian Mahasiswa Universitas Klabat
+          </p>
+        </div>
+        <!-- Action Area -->
+        <div class="w-full pt-4 flex justify-center">
+          <a href="/monitor" class="w-full md:w-64 block">
+            <button
+              class="group relative w-full overflow-hidden py-5 px-10 bg-primary-container text-on-primary-container font-bold rounded-full transition-all duration-300 hover:scale-[1.02] active:scale-95 shadow-[0_10px_30px_rgba(0,229,255,0.3)]"
+            >
+              <span
+                class="relative z-10 flex items-center justify-center gap-2 text-xl font-label tracking-wider"
+              >
+                Mulai
+                <span
+                  class="material-symbols-outlined transition-transform duration-300 group-hover:translate-x-1"
+                  >chevron_right</span
+                >
+              </span>
+              <div
+                class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"
+              ></div>
+            </button>
+          </a>
+        </div>
+      </div>
+    </main>
+    <!-- Overlay Grain Texture (Subtle Cinematic Detail) -->
+    <div
+      class="pointer-events-none fixed inset-0 z-50 opacity-[0.03] mix-blend-overlay"
+      style="
+        background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAjV7oOALYJeLDLroy_uSckynnbMUYvGHQ3XLKPhQH5VPUnE7nZsP72OFd9tsIh-VEW1MA5G6P84UJM58LJlSFWb52IrwuSB1nJZkH34vQ0PANeftNqKx88elKeHiW77yEGbB0Ic7tCbVaoabQs9Ui7lgUM4Zx1d1UzQBQH6CiVp-rUW2jVw5pur2QlmPTZ_ApchCiK564NVpINFa7D24NozfTEHFqrxOX0DFkWWxBomIcVDIfvug-pHWPEZsGU4Z-SjnIw76xTni0&quot;);
+      "
+    ></div>
+  </body>
+</html>

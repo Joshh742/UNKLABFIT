@@ -1,0 +1,7 @@
+tracker_type: bytetrack
+track_high_thresh: 0.5
+track_low_thresh: 0.1 # Sedikit dinaikkan dari 0.05 untuk mengurangi noise
+new_track_thresh: 0.7 # Turunkan sedikit agar lebih mudah mengenali kembali ID yang hilang
+track_buffer: 1000 # Tingkatkan ke 1000 frame agar "ingatan" ID yang hilang lebih lama
+match_thresh: 0.7 # PENTING: Turunkan ke 0.7. Ini memberikan ruang bagi objek untuk bergerak cepat antar frame
+fuse_score: True
