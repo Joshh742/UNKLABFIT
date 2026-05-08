@@ -1,4 +1,0 @@
-# Ignore local environment files and caches
-.env
-__pycache__/
-*.pyc
